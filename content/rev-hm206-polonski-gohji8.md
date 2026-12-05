@@ -50,8 +50,6 @@ public class Mask {
 }
 
 public class Game {
-  //....    
-
   private static void startGameLoop() {
     //...
     do {...} while (errorCount < 6 && mask.contains('*'));  <-- Общая магия
@@ -118,7 +116,7 @@ public class WordChoice {
 
 - Сложные правила пользования классом.   
 
-API класса требует от клиента соблюдения последовательности вызовов методов.  
+API этого класса требует от клиента соблюдения последовательности вызовов методов.  
 
 Чтобы получить случайное слово, сейчас нужно последовательно вызвать два метода: сначала  `readFile()`, потом `getRandomWord()`.  
 Если вызвать сразу `getRandomWord()`, то вся логика поломается:
@@ -151,12 +149,11 @@ private static List<String> readFile(String filePath) {...}
 
 **5. class Mask**
 
-+ 👍 Класс содержит процедуры работы с маской. Для процедурного стиля - норм. 
++ 👍 Класс содержит процедуры работы с маской. Для процедурного стиля такие методы - норм. 
 
 **6. class HangmanRender**
 
 + 👍 Отлично.
-
 
 **7. class Game**
 
@@ -209,7 +206,6 @@ private static void finishGame() {
   }
   //... 
 }
-
 
 //ПРАВИЛЬНО:
 private static void startGameLoop() {
