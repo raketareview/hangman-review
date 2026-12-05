@@ -192,7 +192,7 @@ private static boolean checkPresenceLetterInWord(...) {
 boolean checkPresenceLetterInWord(String inputCharacter, String word)
 ```
 
-- Создавай вспомогательные методы, делай программу более простой и понятной*
+- Создавай вспомогательные методы, делай программу более простой и понятной
 ```java
 
 private static void startGameLoop() {
