@@ -309,7 +309,7 @@ private static List<String> readAndFilterFile(String fileName)
 Но не то и другое вместе
 ```java
 int revealLetter(char[] secretWord, String letter, char[] maskedWord) {
-  //открывает в слове букву
+  //открывает в слове букву letter
   //возвращает количество букв letter в слове    
 }
 ```
