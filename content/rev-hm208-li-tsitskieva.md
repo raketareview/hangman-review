@@ -203,7 +203,7 @@ return words.get(index).toCharArray();
 return scanner.nextLine().trim().toLowerCase();
 ```
 
-- Вместо явного прибавления на единицу, принято использовать инкремент.  
+- Вместо явного прибавления единицы, принято использовать инкремент.  
 Это то же самое, но выглядит компактнее
 ```java
 matchedPositions += 1;
@@ -216,6 +216,7 @@ matchedPositions++;
 ```java
 private static boolean readCommand(Scanner scanner) {
   boolean shouldContinue;
+  String command = "";
   while (true) {
     command = scanner.nextLine().trim().toLowerCase();
     if (command.matches("(новая)\\s*(игра)")) {
@@ -234,7 +235,7 @@ private static boolean readCommand(Scanner scanner) {
 //ПРАВИЛЬНО:
 private static boolean readCommand(Scanner scanner) {
   while (true) {
-    command = scanner.nextLine().trim().toLowerCase();
+    String command = scanner.nextLine().trim().toLowerCase();
     if (command.equals(START)) {
       return true;
     } else if (command.equals(QUIT)) {
