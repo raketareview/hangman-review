@@ -170,19 +170,16 @@ private static List<String> readAndFilterFile(String fileName) {
 Магические буквы, числа, слова. Вводи константы 
 ```java
 System.out.println("Введите \"Новая игра\" для начала новый игры, \"Выход\" для выхода из программы");
-if (command.matches("(новая)\\s*(игра)")) {...}
 if (command.equals("выход")) {...}
 System.out.println("Ошибка. Введите \"Новая игра\" для начала новый игры, \"Выход\" для выхода из программы");
 
 //ПРАВИЛЬНО:
 private static final String START = "Новая игра";
 private static final String QUIT = "Выход";
-private static final String COMMAND_REGEX = "(%s)\\s*(%s)".formatted(START, QUIT);
 
 System.out.printf("Введите '%s' для начала новый игры, '%s' для выхода из программы %n", START, QUIT);
-if (command.matches(COMMAND_REGEX)) {...}
 if (command.equals(QUIT)) {...}
-System.out.printf("Ошибка. Введите '%s' для начала новый игры, '%s' для выхода из программы %n", START, QUIT);
+System.out.printf("Ошибка. Введите '%s' для начала новый игры, '%s' для выхода из программы %n", START, QUIT); 
 ```
 
 Идея в том, что изменяя конкретные значения в одном месте, то есть в константах, они должны изменяться во всех связанных с этими значениями участках кода.
