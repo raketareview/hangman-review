@@ -233,15 +233,18 @@ private static boolean readCommand(Scanner scanner) {
 }
 
 //ПРАВИЛЬНО:
+private static final boolean START_COMMAND = true;
+private static final boolean QUIT_COMMAND = false;
+
 private static boolean readCommand(Scanner scanner) {
   while (true) {
-    String command = scanner.nextLine().trim().toLowerCase();
-    if (command.equals(START)) {
-      return true;
-    } else if (command.equals(QUIT)) {
-      return false;
+    String key = scanner.nextLine().trim().toLowerCase();
+    if (key.equals(START_KEY)) {
+      return START_COMMAND;
+    } else if (key.equals(QUIT_KEY)) {
+      return QUIT_COMMAND;
     } else {
-      System.out.println("Ошибка. Введите \"Новая игра\" для начала новый игры, \"Выход\" для выхода из программы");
+      System.out.printf(...);
     }
   }
 }
